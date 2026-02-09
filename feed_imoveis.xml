@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogo_imoveis data_geracao="2025-12-22 11:23:41">
+<catalogo_imoveis data_geracao="2026-02-09 09:47:35">
 	<empreendimento>
 		<id_produto>L:1</id_produto>
 		<nome>AVULSO</nome>
@@ -106942,10 +106942,10 @@
 		<itemQuartos>1 a 3</itemQuartos>
 		<_lat>-22.9514844</_lat>
 		<_lng>-43.1894901</_lng>
-		<faseObra>Lançamento</faseObra>
+		<faseObra>Pronto</faseObra>
 		<dataLancamento />
 		<previsaoEntrega />
-		<txtRealizacao />
+		<txtRealizacao>Mozak</txtRealizacao>
 		<imagens>
 			<imagem>
 				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=1602&amp;i=23700</url>
@@ -129169,25 +129169,6 @@
 		</imagens>
 	</empreendimento>
 	<empreendimento>
-		<id_produto>L:1842</id_produto>
-		<nome>Atlântico Golf Patrimar</nome>
-		<CEP />
-		<endereco />
-		<numero />
-		<bairro />
-		<cidade />
-		<tipologia />
-		<itemArea />
-		<itemBanho />
-		<itemQuartos />
-		<_lat />
-		<_lng />
-		<faseObra>Lançamento</faseObra>
-		<dataLancamento />
-		<previsaoEntrega />
-		<txtRealizacao />
-	</empreendimento>
-	<empreendimento>
 		<id_produto>L:1843</id_produto>
 		<nome>Redentor 308</nome>
 		<CEP />
@@ -130336,8 +130317,8 @@
 		<itemArea>60 - 145m²</itemArea>
 		<itemBanho />
 		<itemQuartos>2 e 5</itemQuartos>
-		<_lat>-22.9702152</_lat>
-		<_lng>-43.3672403</_lng>
+		<_lat>-22.965567</_lat>
+		<_lng>-43.367135</_lng>
 		<faseObra>Em Construção</faseObra>
 		<dataLancamento>2023-10-26</dataLancamento>
 		<previsaoEntrega>2027-12-01</previsaoEntrega>
@@ -131626,25 +131607,6 @@
 	<empreendimento>
 		<id_produto>L:1911</id_produto>
 		<nome>Playa Exclusive Residences (GSimone Brasil)</nome>
-		<CEP />
-		<endereco />
-		<numero />
-		<bairro />
-		<cidade />
-		<tipologia />
-		<itemArea />
-		<itemBanho />
-		<itemQuartos />
-		<_lat />
-		<_lng />
-		<faseObra>Lançamento</faseObra>
-		<dataLancamento />
-		<previsaoEntrega />
-		<txtRealizacao />
-	</empreendimento>
-	<empreendimento>
-		<id_produto>L:1913</id_produto>
-		<nome>Urca</nome>
 		<CEP />
 		<endereco />
 		<numero />
@@ -134483,25 +134445,6 @@
 		</imagens>
 	</empreendimento>
 	<empreendimento>
-		<id_produto>L:2000</id_produto>
-		<nome>São Conrado</nome>
-		<CEP />
-		<endereco />
-		<numero />
-		<bairro />
-		<cidade />
-		<tipologia />
-		<itemArea />
-		<itemBanho />
-		<itemQuartos />
-		<_lat />
-		<_lng />
-		<faseObra>Lançamento</faseObra>
-		<dataLancamento />
-		<previsaoEntrega />
-		<txtRealizacao />
-	</empreendimento>
-	<empreendimento>
 		<id_produto>L:2001</id_produto>
 		<nome>Góis 44: Hype Apartments</nome>
 		<CEP>22290030</CEP>
@@ -136029,8 +135972,8 @@
 		<itemArea>60 - 145m²</itemArea>
 		<itemBanho />
 		<itemQuartos>2-5</itemQuartos>
-		<_lat>-22.9702152</_lat>
-		<_lng>-43.3672403</_lng>
+		<_lat>-22.966527</_lat>
+		<_lng>-43.367206</_lng>
 		<faseObra>Em Construção</faseObra>
 		<dataLancamento>2024-03-23</dataLancamento>
 		<previsaoEntrega>2028-06-01</previsaoEntrega>
@@ -138709,25 +138652,6 @@
 		</imagens>
 	</empreendimento>
 	<empreendimento>
-		<id_produto>L:2047</id_produto>
-		<nome>Excluir</nome>
-		<CEP>22421026</CEP>
-		<endereco>Rua Nascimento Silva</endereco>
-		<numero>338</numero>
-		<bairro>Ipanema</bairro>
-		<cidade>Rio de Janeiro</cidade>
-		<tipologia />
-		<itemArea />
-		<itemBanho />
-		<itemQuartos />
-		<_lat>-22.9817714</_lat>
-		<_lng>-43.20737949999999</_lng>
-		<faseObra>Lançamento</faseObra>
-		<dataLancamento />
-		<previsaoEntrega />
-		<txtRealizacao>Mozak</txtRealizacao>
-	</empreendimento>
-	<empreendimento>
 		<id_produto>L:2048</id_produto>
 		<nome>Soul Taquá</nome>
 		<CEP>22713169</CEP>
@@ -140443,8 +140367,8 @@
 		<itemArea>33 - 134</itemArea>
 		<itemBanho>até 2</itemBanho>
 		<itemQuartos>1 - 3</itemQuartos>
-		<_lat>-22.9702152</_lat>
-		<_lng>-43.3672403</_lng>
+		<_lat>-22.965635</_lat>
+		<_lng>-43.367396</_lng>
 		<faseObra>Em Construção</faseObra>
 		<dataLancamento>2024-09-27</dataLancamento>
 		<previsaoEntrega>2028-12-01</previsaoEntrega>
@@ -143601,7 +143525,7 @@
 		<itemQuartos>1-2</itemQuartos>
 		<_lat>-22.9707073</_lat>
 		<_lng>-43.1901336</_lng>
-		<faseObra>Lançamento</faseObra>
+		<faseObra>Em Construção</faseObra>
 		<dataLancamento>2024-12-03</dataLancamento>
 		<previsaoEntrega>2027-06-01</previsaoEntrega>
 		<txtRealizacao>Monza</txtRealizacao>
@@ -145391,8 +145315,8 @@
 		<itemArea>28 - 87</itemArea>
 		<itemBanho>1-2</itemBanho>
 		<itemQuartos>1-2</itemQuartos>
-		<_lat>-22.967110</_lat>
-		<_lng>-43.367798</_lng>
+		<_lat>-22.966550</_lat>
+		<_lng>-43.367201</_lng>
 		<faseObra>Lançamento</faseObra>
 		<dataLancamento>2025-04-03</dataLancamento>
 		<previsaoEntrega>2029-07-01</previsaoEntrega>
@@ -147161,7 +147085,7 @@
 		<itemQuartos>2-3</itemQuartos>
 		<_lat>-22.98409019134658</_lat>
 		<_lng>-43.218510216896604</_lng>
-		<faseObra>Lançamento</faseObra>
+		<faseObra>Em Construção</faseObra>
 		<dataLancamento>2025-04-02</dataLancamento>
 		<previsaoEntrega />
 		<txtRealizacao>Mozak</txtRealizacao>
@@ -154277,8 +154201,8 @@
 		<itemArea>50 - 182</itemArea>
 		<itemBanho>1-2</itemBanho>
 		<itemQuartos>2-3</itemQuartos>
-		<_lat>-22.966833</_lat>
-		<_lng>-43.367637</_lng>
+		<_lat>-22.966379</_lat>
+		<_lng>-43.367446</_lng>
 		<faseObra>Lançamento</faseObra>
 		<dataLancamento />
 		<previsaoEntrega />
@@ -157460,5 +157384,869 @@
 		<dataLancamento />
 		<previsaoEntrega />
 		<txtRealizacao>Direcional</txtRealizacao>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2215</id_produto>
+		<nome>Balassiano Vieira Souto</nome>
+		<CEP />
+		<endereco />
+		<numero />
+		<bairro>Ipanema</bairro>
+		<cidade />
+		<tipologia />
+		<itemArea />
+		<itemBanho />
+		<itemQuartos />
+		<_lat />
+		<_lng />
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao />
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2216</id_produto>
+		<nome>Bruma Mozak</nome>
+		<CEP>22441030</CEP>
+		<endereco>Rua Cupertino Durão</endereco>
+		<numero>36</numero>
+		<bairro>Leblon</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia />
+		<itemArea />
+		<itemBanho />
+		<itemQuartos />
+		<_lat />
+		<_lng />
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao>Mozak</txtRealizacao>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2217</id_produto>
+		<nome>Be in Rio Pompeu Loureiro 110</nome>
+		<CEP>22061000</CEP>
+		<endereco>Rua Pompeu Loureiro</endereco>
+		<numero>110</numero>
+		<bairro>Copacabana</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia>Studios e Double Suítes</tipologia>
+		<itemArea>30 - 79</itemArea>
+		<itemBanho>1-2</itemBanho>
+		<itemQuartos>1-2</itemQuartos>
+		<_lat>-22.975061</_lat>
+		<_lng>-43.193402</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao>Opportunity</txtRealizacao>
+		<imagens>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34013</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34014</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34015</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34016</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34017</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34018</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34019</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34020</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34021</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34022</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34023</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34024</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34025</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34026</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34027</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34028</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34029</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34030</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34031</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34032</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34033</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34034</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34035</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2217&amp;i=34036</url>
+				<tipo>planta</tipo>
+			</imagem>
+		</imagens>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2218</id_produto>
+		<nome>Calçada Niemeyer 145</nome>
+		<CEP />
+		<endereco />
+		<numero />
+		<bairro>Leblon</bairro>
+		<cidade />
+		<tipologia />
+		<itemArea />
+		<itemBanho />
+		<itemQuartos />
+		<_lat>-22.933343</_lat>
+		<_lng>-43.363587</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao />
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2219</id_produto>
+		<nome>Estação Botafogo</nome>
+		<CEP />
+		<endereco />
+		<numero />
+		<bairro>Botafogo</bairro>
+		<cidade />
+		<tipologia />
+		<itemArea />
+		<itemBanho />
+		<itemQuartos />
+		<_lat />
+		<_lng />
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao>FATO Gestora</txtRealizacao>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2220</id_produto>
+		<nome>Living Wellness Grajaú</nome>
+		<CEP>20560135</CEP>
+		<endereco>R. José do Patrocínio</endereco>
+		<numero>321</numero>
+		<bairro>Vila Isabel</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia>2 a 4 quartos</tipologia>
+		<itemArea>44 - 90</itemArea>
+		<itemBanho>1-2</itemBanho>
+		<itemQuartos>2-4</itemQuartos>
+		<_lat>-22.917329</_lat>
+		<_lng>-43.262811</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento>2025-02-06</dataLancamento>
+		<previsaoEntrega />
+		<txtRealizacao>Living</txtRealizacao>
+		<imagens>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34059</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34060</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34061</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34062</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34063</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34064</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34065</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34066</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34067</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34068</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34069</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34070</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34071</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34072</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34073</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34074</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34075</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34076</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34077</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34078</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34079</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34080</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34081</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2220&amp;i=34082</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+		</imagens>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2221</id_produto>
+		<nome>Luzes do Rio Condomínio Candeeiro</nome>
+		<CEP>20940001</CEP>
+		<endereco>Rua São Cristóvão</endereco>
+		<numero>19</numero>
+		<bairro>São Cristóvão</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia />
+		<itemArea />
+		<itemBanho />
+		<itemQuartos />
+		<_lat>-22.899761</_lat>
+		<_lng>-43.216070</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao />
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2222</id_produto>
+		<nome>Soul Rio - Gago Coutinho</nome>
+		<CEP />
+		<endereco />
+		<numero />
+		<bairro>Copacabana</bairro>
+		<cidade />
+		<tipologia />
+		<itemArea />
+		<itemBanho />
+		<itemQuartos />
+		<_lat />
+		<_lng />
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao />
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2223</id_produto>
+		<nome>Tide Residencial</nome>
+		<CEP>22790703</CEP>
+		<endereco>Avenida das Américas</endereco>
+		<numero>19125</numero>
+		<bairro>Recreio dos Bandeirantes</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia>1 a 3 quartos</tipologia>
+		<itemArea>34 - 90</itemArea>
+		<itemBanho>1</itemBanho>
+		<itemQuartos>1-3</itemQuartos>
+		<_lat>-23.019787</_lat>
+		<_lng>-43.505811</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao>Vitale</txtRealizacao>
+		<imagens>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34107</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34108</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34109</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34110</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34111</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34112</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34113</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34114</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34115</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34116</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34117</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34118</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34119</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34120</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34121</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34122</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34123</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34124</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34125</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34126</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34127</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34128</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34129</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34130</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34131</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34132</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34133</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34134</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34135</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34136</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34137</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34138</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34139</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34140</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2223&amp;i=34141</url>
+				<tipo>planta</tipo>
+			</imagem>
+		</imagens>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2224</id_produto>
+		<nome>Inn Barra Olímpica</nome>
+		<CEP>22775110</CEP>
+		<endereco>Estrada dos Bandeirantes</endereco>
+		<numero>2856</numero>
+		<bairro>Jacarepaguá</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia>2 Quartos</tipologia>
+		<itemArea>41 - 56</itemArea>
+		<itemBanho>1</itemBanho>
+		<itemQuartos>2</itemQuartos>
+		<_lat>-22.949415</_lat>
+		<_lng>-43.373454</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao>Direcional</txtRealizacao>
+		<imagens>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34037</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34038</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34039</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34040</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34041</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34042</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34043</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34044</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34045</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34046</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34047</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34048</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34049</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34050</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34051</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34052</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34053</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34054</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34055</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34056</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34057</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2224&amp;i=34058</url>
+				<tipo>planta</tipo>
+			</imagem>
+		</imagens>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2225</id_produto>
+		<nome>Vitale Tide</nome>
+		<CEP>22790703</CEP>
+		<endereco>Avenida das Américas</endereco>
+		<numero>19125</numero>
+		<bairro>Recreio dos Bandeirantes</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia>1 a 3 quartos</tipologia>
+		<itemArea>34 - 90</itemArea>
+		<itemBanho>1</itemBanho>
+		<itemQuartos>1-3</itemQuartos>
+		<_lat>-23.019404</_lat>
+		<_lng>-43.506074</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento />
+		<previsaoEntrega />
+		<txtRealizacao>Vitale</txtRealizacao>
+		<imagens>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34083</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34084</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34085</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34086</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34087</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34088</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34089</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34090</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34091</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34092</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34093</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34094</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34095</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34096</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34097</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34098</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34099</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34100</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34101</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34102</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34103</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34104</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34105</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2225&amp;i=34106</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+		</imagens>
+	</empreendimento>
+	<empreendimento>
+		<id_produto>L:2226</id_produto>
+		<nome>Habittá Conecta Campo Grande</nome>
+		<CEP>23080300</CEP>
+		<endereco>Estrada Rio do A</endereco>
+		<numero>1500</numero>
+		<bairro>Campo Grande</bairro>
+		<cidade>Rio de Janeiro</cidade>
+		<tipologia>2 e 3 quartos</tipologia>
+		<itemArea>46 - 77</itemArea>
+		<itemBanho>1</itemBanho>
+		<itemQuartos>2-3</itemQuartos>
+		<_lat>-22.895674</_lat>
+		<_lng>-43.561336</_lng>
+		<faseObra>Lançamento</faseObra>
+		<dataLancamento>2025-11-01</dataLancamento>
+		<previsaoEntrega />
+		<txtRealizacao>Habittá Empreendimentos</txtRealizacao>
+		<imagens>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34142</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34143</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34144</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34145</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34146</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34147</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34148</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34149</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34150</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34151</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34152</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34153</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34154</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34155</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34156</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34157</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34158</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34159</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34160</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34161</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34162</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34163</url>
+				<tipo>perspectiva</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34164</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34165</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34166</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34167</url>
+				<tipo>planta</tipo>
+			</imagem>
+			<imagem>
+				<url>https://cdn.lopesrio.com.br/emp/imgEmp.ashx?e=2226&amp;i=34168</url>
+				<tipo>planta</tipo>
+			</imagem>
+		</imagens>
 	</empreendimento>
 </catalogo_imoveis>
